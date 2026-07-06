@@ -9,7 +9,7 @@ The model is designed to complement traditional scouting by using historical NBA
 # Key Results
 
 - Evaluated all 60 players selected in the 2026 NBA Draft.
-- Applied a historical NBA success model trained on 382 NBA draft selections (2012–2020)
+- Applied a historical NBA success model trained on 382 NBA draft selections (2012–2020).
 - Used college production, physical measurements, and shooting efficiency metrics to generate player success scores.
 - Produced player rankings, draft value analysis, team grades, visualizations, and an exportable Excel report.
 
@@ -59,7 +59,7 @@ The prediction model was trained using historical NBA Draft classes from **2012�
 
 The historical model predicts whether a player reaches a successful NBA career using pre-draft information.
 
-The 2026 draft class is then scored using this trained model.
+For this 2026 draft value analysis, draft position was removed from the prediction features so the model could evaluate prospects based on production, efficiency, age, and physical profile rather than simply reproducing draft order.
 
 ---
 
